@@ -1,0 +1,33 @@
+![image](https://user-images.githubusercontent.com/71594095/132717893-cfd10dab-4ec9-46d8-b84a-cba0a4e34f95.png)
+
+***
+
+### Add new BASIC part to Base Part Collection
+Add new BASIC part in Part Summary screen:
+
+![image](https://user-images.githubusercontent.com/71594095/132760958-d8beec7a-63d0-46c8-a9c6-814bb247e965.png)
+
+**Note**: The above action will create a new entry in the BasePartCollection.xml. This entry will be updated with the correct model positions when the Static Data Refresh is actioned in the Unity Viewer.
+
+***
+
+### Generate FBX file for part using Blender.
+* Import "p_" .DAT file from Azure File Share https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-dat into Blender:
+
+![image](https://user-images.githubusercontent.com/71594095/132635586-9b06d4dc-8695-4491-9555-8879c7ecdbc4.png)
+
+* Export generated FBX file to Azure File Share - https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-fbx: 
+
+![image](https://user-images.githubusercontent.com/71594095/132354018-05a7ab12-9135-47c8-8623-d159c97b85f7.png)
+
+***
+
+### Sync FBX files between Azure and Unity Viewer
+* Click on the "Sync FBX Files button:
+
+![image](https://user-images.githubusercontent.com/71594095/132357228-74d3200c-7c43-48d3-9646-df2290975d58.png)
+
+***
+
+### Update Base Part Collection model position and rotation values in Unity Viewer
+**Note**: This action happens automatically when the static data is updated in the Unity Viewer.
