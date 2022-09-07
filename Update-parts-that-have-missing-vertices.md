@@ -12,6 +12,8 @@ The following should be done in order to rectify this:
 * Update the Read/Write flag on all updated FBX models in the Unity Viewer
 
 
+***
+
 
 ### Generate (i) FBX files for part using Blender.
 * Import "p_" .DAT file from Azure File Share https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-dat into Blender:
