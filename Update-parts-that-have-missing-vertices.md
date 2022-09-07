@@ -4,7 +4,7 @@ Some FBX part models when imported into Unity don't show all vertices (example b
 
 The following should be done in order to rectify this:
 
-* Generate (i) FBX files for part using Blender.
+* Generate "i" FBX files for part using Blender.
 * Change the mode from Object Mode to Edit Mode or press TAB
 * Calculate the Normals to face **inside** by pressing CTRL + SHIFT + N:
 * Export generated FBX file with "i" appended to filename to Azure File Share - https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-fbx:
