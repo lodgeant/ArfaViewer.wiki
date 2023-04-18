@@ -15,6 +15,9 @@
 ***
 
 3. Create entry in Set Details screen.
+
+***
+
 4. Update instruction refs and upload instructions from web.
 
 
