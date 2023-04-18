@@ -20,5 +20,8 @@
 
 ### 4. Update instruction refs and upload instructions from web.
 
+***
 
+5. Add parts to all models
+Create FBX files when required.
 
