@@ -2,7 +2,7 @@
 
 ***
 
-2. Create "Generate Set" JIRA.
+### 2. Create "Generate Set" JIRA.
 
 * Set Details: Create New Set
 * Set Details: Update Instruction Refs and Upload Instructions from Web
@@ -14,11 +14,11 @@
 
 ***
 
-3. Create entry in Set Details screen.
+### 3. Create entry in Set Details screen.
 
 ***
 
-4. Update instruction refs and upload instructions from web.
+### 4. Update instruction refs and upload instructions from web.
 
 
 
