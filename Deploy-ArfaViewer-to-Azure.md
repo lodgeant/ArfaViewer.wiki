@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/71594095/131154831-43e6eea6-81b2-4cca-a7da-44c5eea8ba69.png)
 
-* Click on Publish Now. The Output window should show something like the below:
+* Click on Publish Now in Visual Studio. The Output window should show something like the below:
 
 ![image](https://user-images.githubusercontent.com/71594095/131155472-34191c9d-b996-4339-a4de-ade734480ca4.png)
 
