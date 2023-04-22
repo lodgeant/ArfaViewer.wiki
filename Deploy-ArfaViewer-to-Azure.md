@@ -1,4 +1,4 @@
-* Ensure Publish attributes are populated. Make sure that you check the "The application is available online only." checkbox in the "Install Mode and Settings" section.
+* Ensure Publish attributes are populated. Make sure that you check the **"The application is available online only"** checkbox in the **"Install Mode and Settings"** section.
 
 **Publishing Folder**: \\\\lodgeaccount.file.core.windows.net\lodgeant-fs\PUBLISH LOCATION\Generator\
 **Installation Folder URL**: https://lodgeaccount.blob.core.windows.net/click-once/Generator/
