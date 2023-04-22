@@ -12,7 +12,7 @@ Add new BASIC part in Part Summary screen:
 ***
 
 ### Generate FBX file for part using Blender.
-* Import "p_" .DAT file from Azure File Share https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-dat into Blender:
+* Import "p_####" .DAT file from Azure File Share https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-dat into Blender:
 
 ![image](https://user-images.githubusercontent.com/71594095/132635586-9b06d4dc-8695-4491-9555-8879c7ecdbc4.png)
 
