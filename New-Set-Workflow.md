@@ -1,18 +1,20 @@
-### 1. Set Details Screen
+### 1. ArfaViewer - Set Details Screen
 * 1a. Create entry in Set Details screen.
 * 1b. Update Instruction Refs and Upload Instructions from Web.
 * 1c. Upload Theme and Subtheme image(s) from Brickopedia.
 
-### 2. Instruction Viewer
+### 2. ArfaViewer - Instruction Viewer Screen
 * 2a - Add all relevant Steps, Parts and SubModels.
 * 2b - Check for new Parts added as COMPOSITE instead of BASIC.
 
 ### 3. Blender
 * 3 - Generate all Part FBX models and export to Azure FileShare.
 
-### 4. Static Data
+### 4. ArfaViewer - Static Data
 * 4a - Sync FileShare FBX with Unity FBX using Sync FBX Files function.
 * 4b - Move all "p_" files to archive folder. (Could this be automated?)
+
+***
 
 ### 5. Unity Viewer - Manage new Parts
 * 4a - Open Unity Viewer in Editor and re-generate AssetBundle for all FBX models (part-fbx) using Create part.fbx Asset Bundle function.
