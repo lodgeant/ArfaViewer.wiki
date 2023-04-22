@@ -10,7 +10,7 @@
 
 ![image](https://user-images.githubusercontent.com/71594095/131155472-34191c9d-b996-4339-a4de-ade734480ca4.png)
 
-* All files should be generated in the **PUBLISH LOCATION/Generator** directory in Azure:
+* All files should be generated in the **PUBLISH LOCATION/Generator** directory in the Azure FileShare location:
 
 ![image](https://user-images.githubusercontent.com/71594095/131156248-d311e465-dea6-4934-b470-505b7bc2fefa.png)
 
