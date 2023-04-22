@@ -4,7 +4,7 @@
 **Installation Folder URL**: https://lodgeaccount.blob.core.windows.net/click-once/Generator/
 Note: Make sure that you check the "The application is available online only." checkbox in the "Install Mode and Settings" section.
 
-![image](https://user-images.githubusercontent.com/71594095/131154831-43e6eea6-81b2-4cca-a7da-44c5eea8ba69.png)
+![image](https://user-images.githubusercontent.com/71594095/233804449-c62d0538-7a35-469d-a63f-389737d9bbfd.png)
 
 * Click on Publish Now in Visual Studio. The Output window should show something like the below:
 
