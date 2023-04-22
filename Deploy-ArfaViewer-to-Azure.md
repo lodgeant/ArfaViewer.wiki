@@ -2,6 +2,7 @@
 
 **Publishing Folder**: \\\\lodgeaccount.file.core.windows.net\lodgeant-fs\PUBLISH LOCATION\Generator\
 **Installation Folder URL**: https://lodgeaccount.blob.core.windows.net/click-once/Generator/
+
 Note: Make sure that you check the "The application is available online only." checkbox in the "Install Mode and Settings" section.
 
 ![image](https://user-images.githubusercontent.com/71594095/233804459-621b34f6-2347-4e73-b9fb-e06c3703e652.png)
