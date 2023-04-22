@@ -1,31 +1,20 @@
 ### General
-L = Load set
-
-U = Unload set
-
-F1 = Change tray functions - change to LID_RANDOM (TO BE CHECKED)
-
-F2 = Change tray functions - change to BRICKBUDDY (TO BE CHECKED)
-
-F5 = Refresh static data (TO BE CHECKED)
+* L = Load set
+* U = Unload set
+* F1 = Change tray functions - change to LID_RANDOM (TO BE CHECKED)
+* F2 = Change tray functions - change to BRICKBUDDY (TO BE CHECKED)
+* F5 = Refresh static data (TO BE CHECKED)
 
 ***
 
 ### Camera Functions
-,. = Rotate around current Build Position
-
-[] = Zoom In/Out of current Build Position
-
-Z = Move camera left
-
-X = Move camera right
-
-O = Move camera "forward" (towards background)
-
-K = Move camera "backwards" (towards foreground)
-
-Q = Rotate over current Build Model
-
+* ,. = Rotate around current Build Position
+* [] = Zoom In/Out of current Build Position
+* Z = Move camera left
+* X = Move camera right
+* O = Move camera "forward" (towards background)
+* K = Move camera "backwards" (towards foreground)
+* Q = Rotate over current Build Model
 A = Rotate under current Build Model
 
 Esc = Move camera to show Overall View
