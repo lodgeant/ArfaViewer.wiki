@@ -8,7 +8,7 @@
 * 2b - Check for new Parts added as COMPOSITE instead of BASIC.
 
 ### 3. Blender
-* 3 - Generate all Part FBX models and export to Azure FileShare.
+* 3 - Generate all Part FBX models and export to Azure FileShare (see [here](https://github.com/lodgeant/ArfaViewer/wiki/Add-new-BASIC-part)).
 
 ### 4. ArfaViewer - Static Data
 * 4a - Sync FileShare FBX with Unity FBX using Sync FBX Files function.
