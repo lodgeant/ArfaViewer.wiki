@@ -23,7 +23,16 @@ All the following are repeatable...
 
 ![image](https://user-images.githubusercontent.com/71594095/233851672-b606d26b-4967-4203-9429-a0931437a4af.png)
 
-* 5b - Upload “static-data/asset-bundles/part-fbx” file to “asset-bundles” BLOB location using Upload part.fbx to BLOB function.
+* 5b - Upload “Z:\static-data\asset-bundles\part-fbx” file to “asset-bundles” BLOB location using Upload part.fbx to BLOB function.
+
+![image](https://user-images.githubusercontent.com/71594095/233851897-d88b26bc-86c0-4937-88a9-cacd38f9fc9e.png)
+
+![image](https://user-images.githubusercontent.com/71594095/233852549-181c0547-ed22-468e-8015-60ca54032a92.png)
+
+
+
+
+
 * 5c - Update the base positions of Parts using new FBX models using Update BasePart Offsets function on Main Camera.
 * 5d - Check if any FBX models need an "i" update.
 
