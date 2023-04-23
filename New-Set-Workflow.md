@@ -31,11 +31,10 @@ All the following are repeatable...
 
 ![image](https://user-images.githubusercontent.com/71594095/233852549-181c0547-ed22-468e-8015-60ca54032a92.png)
 
-
-
-
-
 * 5c - Update the base positions of Parts using new FBX models using Update BasePart Offsets function on Main Camera.
+
+![image](https://user-images.githubusercontent.com/71594095/233852736-f5319a34-0b35-4eb5-b1a9-579550fa7360.png)
+
 * 5d - Check if any FBX models need an "i" update.
 
 ***
