@@ -14,7 +14,7 @@ All the following are repeatable...
 
 ### 4. ArfaViewer - Static Data
 * 4a - Sync FBX files between Azure FileShare and Unity Viewer using "Sync FBX Files function".
-* 4b - Move all "p_" files to archive folder. (Could this be automated?)
+* 4b - Move all "p_" files to archive folder on Azure FileShare. (Could this be automated?)
 
 ***
 
