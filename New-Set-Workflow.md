@@ -24,6 +24,8 @@ All the following are repeatable...
 * 5c - Update the base positions of Parts using new FBX models using Update BasePart Offsets function on Main Camera.
 * 5d - Check if any FBX models need an "i" update.
 
+***
+
 ### 6. Unity Viewer - Create Set Models
 * 6a - Use Unity Viewer to create Model and SubModels.
 * 6b - Sync all the Part position and rotation for the Model and SubModels.
