@@ -18,7 +18,7 @@ Add new BASIC part in Part Summary screen:
 
 * 2b. Export generated FBX file to files-fbx location in Azure File Share (https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-fbx). Ensure all Export Options are selected correctly: 
 
-![image](https://user-images.githubusercontent.com/71594095/233843554-4e8dc240-62e8-4286-82b6-ee17823ceeb8.png)
+![image](https://user-images.githubusercontent.com/71594095/233843587-c776fd9b-c558-469e-9fba-0ea4d594814f.png)
 
 ***
 
