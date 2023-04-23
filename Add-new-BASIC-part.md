@@ -22,16 +22,24 @@ Add new BASIC part in Part Summary screen:
 
 ***
 
-### 3. Sync FBX files between Azure and Unity Viewer
-* **3a**. Click on the "Sync FBX Files button:
+### 4a. Sync FBX files between Azure FileShare and Unity Viewer using "Sync FBX Files function"
+* **4a1**. Click on the "Sync FBX Files button:
 ![image](https://user-images.githubusercontent.com/71594095/233843758-123a16ee-afa5-45ef-9f7d-16e93ef98852.png)
 
-* **3b**. Ensure that sync has completed successfully:
+* **4a2**. Ensure that sync has completed successfully:
 
 ![image](https://user-images.githubusercontent.com/71594095/233843842-9c18e4d2-0f22-413d-98bb-65288ed3d585.png)
 ![image](https://user-images.githubusercontent.com/71594095/233843891-b49cd6ec-5921-4969-a1d8-97c2c20ddf19.png)
 
 ***
+
+
+
+
+### 4b. Move all "p_" files to archive folder on Azure FileShare.
+
+
+
 
 ### 4. Update Base Part Collection model position and rotation values in Unity Viewer
 **Note**: This action happens automatically when the static data is updated in the Unity Viewer.
