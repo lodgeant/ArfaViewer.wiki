@@ -12,10 +12,3 @@ Add new BASIC part in Part Summary screen:
 ***
 
 
-
-
-
-
-
-### 4. Update Base Part Collection model position and rotation values in Unity Viewer
-**Note**: This action happens automatically when the static data is updated in the Unity Viewer.
