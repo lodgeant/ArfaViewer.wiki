@@ -27,16 +27,10 @@ Add new BASIC part in Part Summary screen:
 ![image](https://user-images.githubusercontent.com/71594095/233843758-123a16ee-afa5-45ef-9f7d-16e93ef98852.png)
 
 * 3b. Ensure that sync has completed successfully:
+
 ![image](https://user-images.githubusercontent.com/71594095/233843842-9c18e4d2-0f22-413d-98bb-65288ed3d585.png)
 
 ![image](https://user-images.githubusercontent.com/71594095/233843891-b49cd6ec-5921-4969-a1d8-97c2c20ddf19.png)
-
-
-
-
-
-
-
 
 ***
 
