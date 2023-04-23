@@ -22,19 +22,19 @@ Add new BASIC part in Part Summary screen:
 
 ***
 
-
-
-
-
-
-
-
-
-
 ### 3. Sync FBX files between Azure and Unity Viewer
-* Click on the "Sync FBX Files button:
+* 3a. Click on the "Sync FBX Files button:
+![image](https://user-images.githubusercontent.com/71594095/233843758-123a16ee-afa5-45ef-9f7d-16e93ef98852.png)
 
+* 3b. Ensure that sync has completed successfully:
 ![image](https://user-images.githubusercontent.com/71594095/132357228-74d3200c-7c43-48d3-9646-df2290975d58.png)
+
+
+
+
+
+
+
 
 ***
 
