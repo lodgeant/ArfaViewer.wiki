@@ -19,10 +19,10 @@ All the following are repeatable...
 ***
 
 ### 5. Unity Viewer - Manage new Parts
-* 4a - Open Unity Viewer in Editor and re-generate AssetBundle for all FBX models (part-fbx) using Create part.fbx Asset Bundle function.
-* 4b - Upload “static-data/asset-bundles/part-fbx” file to “asset-bundles” BLOB location using Upload part.fbx to BLOB function.
-* 4c - Update the base positions of Parts using new FBX models using Update BasePart Offsets function on Main Camera.
-* 4d - Check if any FBX models need an "i" update.
+* 5a - Open Unity Viewer in Editor and re-generate AssetBundle for all FBX models (part-fbx) using Create part.fbx Asset Bundle function.
+* 5b - Upload “static-data/asset-bundles/part-fbx” file to “asset-bundles” BLOB location using Upload part.fbx to BLOB function.
+* 5c - Update the base positions of Parts using new FBX models using Update BasePart Offsets function on Main Camera.
+* 5d - Check if any FBX models need an "i" update.
 
 ### 6. Unity Viewer - Create Set Models
 * 6a - Use Unity Viewer to create Model and SubModels.
