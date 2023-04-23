@@ -13,7 +13,7 @@ All the following are repeatable...
 * **3** - Generate all Part FBX models and export to Azure FileShare (see [here](https://github.com/lodgeant/ArfaViewer/wiki/Generate-FBX-file-for-part-using-Blender)).
 
 ### 4. ArfaViewer - Static Data 
-* **4a** - Sync FBX files between Azure FileShare and Unity Viewer using "Sync FBX Files function" (see [here](https://github.com/lodgeant/ArfaViewer/wiki/Syncing-FBX-files-between-Azure-FileShare-and-Unity-Viewer)).
+* **4a** - Sync FBX files between Azure FileShare and Unity Viewer part diretory using "Sync FBX Files function" (see [here](https://github.com/lodgeant/ArfaViewer/wiki/Syncing-FBX-files-between-Azure-FileShare-and-Unity-Viewer)).
 * **4b** - Move all "p_" files to archive folder on Azure FileShare (see [here](https://github.com/lodgeant/ArfaViewer/wiki/Syncing-FBX-files-between-Azure-FileShare-and-Unity-Viewer)). (Could this be automated?)
 
 ***
