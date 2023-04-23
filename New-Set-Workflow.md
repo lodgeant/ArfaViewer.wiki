@@ -1,10 +1,10 @@
 ### 1. ArfaViewer - Set Details Screen
-* 1a. Create entry in Set Details screen.
-* 1b. Update Instruction Refs and Upload Instructions from Web.
-* 1c. Upload Theme and Subtheme image(s) from Brickopedia.
+* 1a. Create set entry in Set Details screen.
+* 1b. Update set entry with Instruction Refs and Upload Instructions from Web.
+* 1c. Upload set entry Theme and Subtheme image(s) from Brickopedia.
 
 ***
-
+All the following are repeatable...
 ### 2. ArfaViewer - Instruction Viewer Screen
 * 2a - Add all relevant Steps, Parts and SubModels.
 * 2b - Check for new Parts added as COMPOSITE instead of BASIC.
