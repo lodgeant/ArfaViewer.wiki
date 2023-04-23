@@ -14,5 +14,5 @@
 
 ### 4b. Move all "p_" files to archive folder on Azure FileShare.
 * **4b1**. Move all files starting with "p_" between the locations below:
-** Z:\static-data\files-dat => 
-** Z:\static-data\files-dat\archive
+* Z:\static-data\files-dat => 
+* Z:\static-data\files-dat\archive
