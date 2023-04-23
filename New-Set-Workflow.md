@@ -1,13 +1,13 @@
 ### 1. ArfaViewer - Set Details Screen
-* **1a.** Create set entry in Set Details screen.
-* **1b.** Update set entry with Instruction Refs and Upload Instructions from Web.
-* **1c.** Upload set entry Theme and Subtheme image(s) from Brickopedia.
+* **1a** - Create set entry in Set Details screen.
+* **1b** - Update set entry with Instruction Refs and Upload Instructions from Web.
+* **1c** - Upload set entry Theme and Subtheme image(s) from Brickopedia.
 
 ***
 All the following are repeatable...
 ### 2. ArfaViewer - Instruction Viewer Screen
-* **2a.** Add all relevant Steps, Parts and SubModels.
-* **2b.** Check for new Parts added as COMPOSITE instead of BASIC.
+* **2a** - Add all relevant Steps, Parts and SubModels.
+* **2b** - Check for new Parts added as COMPOSITE instead of BASIC.
 
 ### 3. Blender
 * **3** - Generate all Part FBX models and export to Azure FileShare (see [here](https://github.com/lodgeant/ArfaViewer/wiki/Generate-FBX-file-for-part-using-Blender)).
