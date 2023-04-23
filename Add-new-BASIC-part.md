@@ -2,7 +2,7 @@
 
 ***
 
-### Add new BASIC part to Base Part Collection
+### 1. Add new BASIC part to Base Part Collection
 Add new BASIC part in Part Summary screen:
 
 ![image](https://user-images.githubusercontent.com/71594095/132760958-d8beec7a-63d0-46c8-a9c6-814bb247e965.png)
@@ -11,7 +11,7 @@ Add new BASIC part in Part Summary screen:
 
 ***
 
-### Generate FBX file for part using Blender.
+### 2. Generate FBX file for part using Blender.
 * Import "p_####" .DAT file from **files-dat** location in Azure File Share (https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-dat) into Blender. Ensure all Import Options are selected correctly:
 
 ![image](https://user-images.githubusercontent.com/71594095/233805251-346dbd7f-ee24-4a4d-923c-cd5d34ea5fb9.png)
@@ -22,12 +22,12 @@ Add new BASIC part in Part Summary screen:
 
 ***
 
-### Sync FBX files between Azure and Unity Viewer
+### 3. Sync FBX files between Azure and Unity Viewer
 * Click on the "Sync FBX Files button:
 
 ![image](https://user-images.githubusercontent.com/71594095/132357228-74d3200c-7c43-48d3-9646-df2290975d58.png)
 
 ***
 
-### Update Base Part Collection model position and rotation values in Unity Viewer
+### 4. Update Base Part Collection model position and rotation values in Unity Viewer
 **Note**: This action happens automatically when the static data is updated in the Unity Viewer.
