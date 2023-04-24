@@ -3,7 +3,7 @@
 * **1b** - Update set entry with Instruction Refs and Upload Instructions from Web.
 * **1c** - Upload set entry Theme and Subtheme image(s) from Brickopedia.
 
-![image](https://user-images.githubusercontent.com/71594095/234105302-6e735a61-84a4-405c-aae2-6c8c7b2443d8.png)
+![image](https://user-images.githubusercontent.com/71594095/234105429-51e9afe7-8a90-437d-ac8e-7d2c9dadf8ab.png)
 
 ***
 All the following are repeatable...
