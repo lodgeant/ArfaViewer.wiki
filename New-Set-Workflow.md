@@ -3,6 +3,8 @@
 * **1b** - Update set entry with Instruction Refs and Upload Instructions from Web.
 * **1c** - Upload set entry Theme and Subtheme image(s) from Brickopedia.
 
+![image](https://user-images.githubusercontent.com/71594095/234105302-6e735a61-84a4-405c-aae2-6c8c7b2443d8.png)
+
 ***
 All the following are repeatable...
 ### 2. ArfaViewer - Instruction Viewer Screen
