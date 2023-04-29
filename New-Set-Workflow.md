@@ -43,7 +43,11 @@ All the following are repeatable...
 
 ### 6. Unity Viewer - Create Set Models
 * **6a** - Use Unity Viewer to create Model and SubModels.
-* **6b** - Sync all the Part position and rotation for the Model and SubModels.
+
+
+
+### 7. ArfaViewer - Sync part positions 
+* *7a** - Sync all the Part position and rotation for the Model and SubModels.
 
 ![image](https://user-images.githubusercontent.com/71594095/233853432-92903d3e-1b2d-4652-b7f3-749617e6d04b.png)
 
