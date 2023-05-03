@@ -15,5 +15,6 @@
 ### 4b. Move all files starting with "p_" to archive folder on Azure FileShare.
 * **4b1**. Move all files starting with "p_" between the locations below (https://lodgeaccount.file.core.windows.net/lodgeant-fs/static-data/files-dat) using the "Archive All" function in the Static Data screen:
   * Z:\static-data\files-dat => Z:\static-data\files-dat\archive
+
 ![image](https://user-images.githubusercontent.com/71594095/235870471-57973179-8356-4657-9071-d5d6b9201658.png)
 
