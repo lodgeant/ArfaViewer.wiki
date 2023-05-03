@@ -18,3 +18,8 @@
 
 ![image](https://user-images.githubusercontent.com/71594095/235870471-57973179-8356-4657-9071-d5d6b9201658.png)
 
+
+* **4b2**. Ensure that the archive has completed successfully:
+
+![image](https://user-images.githubusercontent.com/71594095/235870783-1975b375-3cee-4980-9353-a1e85a3372e7.png)
+
